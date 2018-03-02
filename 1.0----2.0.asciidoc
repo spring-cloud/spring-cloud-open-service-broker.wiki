@@ -1,1 +1,0 @@
-Spring Cloud Open Service Broker 2.0 Migration Guide
