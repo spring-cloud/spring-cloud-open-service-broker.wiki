@@ -13,3 +13,7 @@ The coordinates for the project dependencies have changed to reflect the new pro
 == Builder pattern for request and response classes
 
 == Package structure
+
+== Security
+
+This project no longer has a dependency on Spring Security, and does not configure any security for the service broker endpoints. Security is not part of the Open Service Broker API specification, and platforms that support the Open Service Broker API have different security requirements, so security is left to implementing projects. 
