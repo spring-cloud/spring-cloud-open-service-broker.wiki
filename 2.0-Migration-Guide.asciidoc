@@ -6,7 +6,7 @@ The following sections detail changes that are required to applications using Sp
 
 == Requirements
 
-This project now requires at a minimum *Java 8*, *Spring Framework 4*, and *Spring Boot 2*. 
+This project now requires at a minimum *Java 8*, *Spring Framework 5*, and *Spring Boot 2*. 
 
 == Artifacts
 
