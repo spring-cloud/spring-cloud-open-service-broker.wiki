@@ -1,4 +1,0 @@
-
-
-* Migration Guide[wiki/2.0 Migration]
-** Tips for migrating from Spring Cloud - Cloud Foundry Service Broker 1.x to Spring Cloud Open Service Broker 2.x
